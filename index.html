@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Form Assignment</title>
+</head>
+<body>
+
+    <h1>Registration Form</h1>
+
+    <form>
+
+        <!-- Fieldset 1: Bio Data -->
+        <fieldset>
+            <legend><b>Bio Data</b></legend>
+
+            Name:
+            <input type="text" name="name" required>
+            <br><br>
+
+            Password:
+            <input type="password" name="password" minlength="5" maxlength="10" required>
+            <br><br>
+
+            Date of Birth:
+            <input type="date" name="dob" required>
+            <br><br>
+
+            Profile Picture:
+            <input type="file" name="profile">
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <br><br>
+
+            Nationality:
+            <select name="nationality">
+                <option value="pakistan">Pakistan</option>
+                <option value="india">India</option>
+                <option value="uk">UK</option>
+                <option value="usa">USA</option>
+            </select>
+            <br><br>
+
+            City:
+            <select name="city">
+                <option>Karachi</option>
+                <option>Lahore</option>
+                <option>Islamabad</option>
+                <option>Quetta</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Fieldset 2: Professional Experience -->
+        <fieldset>
+            <legend><b>Professional Experience</b></legend>
+
+            Total Experience (Years):
+            <input type="number" name="experience" min="5">
+            <br><br>
+
+            Qualification:
+            <select name="qualification">
+                <option>Matric</option>
+                <option>Intermediate</option>
+                <option>Bachelor</option>
+                <option>Master</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Fieldset 3: Other Details -->
+        <fieldset>
+            <legend><b>Other Details</b></legend>
+
+            Favourite Subjects:
+            <select name="subjects" multiple>
+                <option>Math</option>
+                <option>Physics</option>
+                <option>Computer</option>
+                <option>English</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>
